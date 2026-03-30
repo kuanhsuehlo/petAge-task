@@ -120,7 +120,7 @@ function renderHistory() {
     ).join('');
 }
 
-// ========== 清除紀錄 ==========
+// 清除紀錄
 function clearHistory() {
     localStorage.removeItem(STORAGE_KEY);
     document.getElementById('result').style.display = 'none';
