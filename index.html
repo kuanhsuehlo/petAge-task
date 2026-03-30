@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>狗狗年齡換算器</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🐕 狗狗年齡換算器</h1>
+        <p class="subtitle">選擇狗狗的生日，自動計算人類年齡</p>
+
+        <div class="input-group">
+            <label for="size">狗狗體型</label>
+            <select id="size">
+                <option value="small">小型犬（< 10 kg）</option>
+                <option value="medium">中型犬（10–25 kg）</option>
+                <option value="large">大型犬（> 25 kg）</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="birthday">
+                狗狗生日
+                <span class="label-hint">（選擇出生日期）</span>
+            </label>
+            <input type="date" id="birthday" max="">
+            <div class="age-display" id="ageDisplay"></div>
+        </div>
+
+        <button class="btn-calc" id="calcBtn" onclick="calculate()" disabled>換算</button>
+
+        <div class="result" id="result">
+            <div class="label-text">相當於人類</div>
+            <div class="age" id="humanAge">-</div>
+            <div class="label-text">歲</div>
+            <div class="detail" id="resultDetail"></div>
+        </div>
+
+        <div class="history">
+            <h3>
+                歷史紀錄
+                <button onclick="clearHistory()">清除全部</button>
+            </h3>
+            <ul class="history-list" id="historyList"></ul>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
